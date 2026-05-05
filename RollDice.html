@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roll Dice</title>
+</head>
+<style>
+*{
+    padding:0px ;
+    margin:0px ;
+}
+body{
+    background-color: rgb(61, 127, 127);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content : center;
+    align-items : center;
+}
+img{
+    width: 100;
+    height:100 ;
+    display: block;
+    margin: auto;
+    margin-top: 100px;
+    justify-content : center;
+}
+div{
+    width:300px ;
+    height: 300px; 
+    background-color:rgb(4, 158, 158) ;
+    text-align: center;
+    border-radius: 30px;
+    padding: 20px;
+}
+button{
+    font-size: 10px;
+    background-color: rgb(147, 139, 139);
+    border-radius: 10px;
+    margin-top: 20px;
+    padding: 10px;
+}
+h1{
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+</style>
+<body>
+    <div>
+<h1>You Got</h1>
+<img src="dice1.jpg" alt=""weight="80px">
+<button>Roll Dice</button>
+</div>
+</body>
+<script>
+let headOne = document.querySelector("h1")
+let image = document.querySelector("img")
+let button = document.querySelector("button")
+
+button.addEventListener("click", ()=>{
+let randomNum = Math.ceil(Math.random()*6)
+console.log(randomNum)
+headOne.textContent= `You Got ${randomNum}`
+image.src="dice" + randomNum + ".jpg"
+})
+
+</script>
+</html>
